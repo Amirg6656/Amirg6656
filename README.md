@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Amirmahdi Ganji 👋</h1>
 
-<!--
-**Amirg6656/Amirg6656** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Computer Engineering Student at Imam Khomeini International University
+  <br>
+  Backend & Web Developer
+</p>
 
-Here are some ideas to get you started:
+<h2 align="center">⚙️ Languages & Tools</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,js,nodejs,c,java,postgres,mysql,docker,linux,git,github&perline=8" />
+</p>
+
+<h2 align="center">Connect with Me</h2>
+
+<p align="center">
+  <a href="https://github.com/Amirg6656">GitHub</a>
+  &nbsp; | &nbsp;
+  <a href="https://www.linkedin.com/in/amirmahdi-ganji-409411351/">LinkedIn</a>
+  &nbsp; | &nbsp;
+  <a href="mailto:amir.mahdi.ganji.6656@gmail.com">Email</a>
+</p>
