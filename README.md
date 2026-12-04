@@ -1,43 +1,70 @@
-<h1 align="center">Hi, I'm Amirmahdi Ganji 👋</h1>
+<h1 align="center">Hey there, I'm Amirmahdi! 👋</h1>
+
+<h3 align="center">
+  Computer Engineering Student | Backend & Web Developer
+</h3>
 
 <p align="center">
-  Computer Engineering Student at Imam Khomeini International University
+  🎓 Imam Khomeini International University
   <br>
-  Backend & Web Developer
+  💻 Interested in Backend Development, Web Technologies, and Software Engineering
 </p>
 
 ---
 
-<h2>About Me</h2>
+### 🌱 About Me
+
+I'm a Computer Engineering student with a strong interest in backend and web development.
+I enjoy building web applications, exploring new technologies, and improving my skills
+through hands-on projects.
+
+My main focus is working with **Python and Django**, while also exploring backend
+development with **Node.js**. I'm always eager to learn, solve problems, and turn ideas
+into practical software.
+
+---
+
+### 🛠️ Skills
+
+#### 💬 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,java,c" />
+</p>
+
+#### 🚀 Frameworks & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=django,nodejs" />
+</p>
+
+#### 🗄️ Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+#### 🔧 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux" />
+</p>
+
+---
+
+### 📫 Connect with Me
 
 <p>
-  I'm a Computer Engineering student interested in backend and web development.
-  I work with Python and Django, and I'm also exploring server-side development
-  with Node.js. I enjoy building web applications, solving programming problems,
-  and improving my software development skills through academic and personal projects.
+  <a href="https://github.com/Amirg6656">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/amirmahdi-ganji-409411351/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:amir.mahdi.ganji.6656@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://t.me/Amirganji6656">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
 </p>
 
-<h2 align="center">⚙️ Languages & Tools</h2>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,js,nodejs,c,java,postgres,mysql,docker,linux,git,github&perline=8" />
-</p>
-
-<h2>Areas of Interest</h2>
-
-<ul>
-  <li>Backend Development</li>
-  <li>Web Application Development</li>
-  <li>Server-side Development</li>
-  <li>Software Engineering</li>
-</ul>
-
-<h2 align="center">Connect with Me</h2>
-
-<p align="center">
-  <a href="https://github.com/Amirg6656">GitHub</a>
-  &nbsp; | &nbsp;
-  <a href="https://www.linkedin.com/in/amirmahdi-ganji-409411351/">LinkedIn</a>
-  &nbsp; | &nbsp;
-  <a href="mailto:amir.mahdi.ganji.6656@gmail.com">Email</a>
+  ✨ Always learning, always building.
 </p>
